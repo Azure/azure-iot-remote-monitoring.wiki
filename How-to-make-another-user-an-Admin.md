@@ -8,11 +8,19 @@ Implicit ReadOnly - This is the same as ReadOnly, but is granted to all users of
 Exact steps for changing roles:
 
 1) Go to: https://manage.windowsazure.com
+
 2) Select Active Directory
+
 3) Click the name of your directory (it will highlight on hover over with mouse)
+
 4) Click Applications
+
 5) If you DON'T see your application in list, switch the show drop down to "Applications my company owns" and click the check mark
+
 6) Click the Name of the Application that matches your suite Name (it will highlight on hover over with mouse)
+
 7) Click Users
+
 8) Select the user you want to switch roles
+
 9) Click the Assign button and role (Admin) then click the check mark.
