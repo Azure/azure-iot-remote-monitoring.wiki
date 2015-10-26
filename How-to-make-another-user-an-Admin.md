@@ -6,7 +6,7 @@ There are two defined roles, and one implicit role.
 * Implicit ReadOnly - This is the same as ReadOnly, but is granted to all users of your active directory.  
    This was done for convenience during development. You can remove this role by changing the [RolePermissions.cs](https://github.com/Azure/azure-iot-remote-monitoring/blob/master/DeviceAdministration/Web/Security/RolePermissions.cs)
 
-Exact steps for changing roles:
+Exact steps for changing roles (requires AAD Admin permissions):
 
 1) Go to: <https://manage.windowsazure.com>  
 2) Select Active Directory  
