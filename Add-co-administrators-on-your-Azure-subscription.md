@@ -4,7 +4,7 @@ There are two defined roles, and one implicit role.
 * Admin - Has full control to add, manage, and remove devices
 * ReadOnly - Has ability to view devices
 * Implicit ReadOnly - This is the same as ReadOnly, but is granted to all users of your active directory.  
-   This was done for convenience during development. You can remove this role by changing the [RolePermissions.cs](https://github.com/Azure/azure-iot-remote-monitoring/blob/master/DeviceAdministration/Web/Security/RolePermissions.cs)
+   This was done for convenience during development. You can remove this role by modifying the [RolePermissions.cs](https://github.com/Azure/azure-iot-remote-monitoring/blob/master/DeviceAdministration/Web/Security/RolePermissions.cs)
 
 Exact steps for changing roles (requires AAD Admin permissions):
 
