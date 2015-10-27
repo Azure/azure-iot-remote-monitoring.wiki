@@ -1,11 +1,17 @@
-Local deployment creates the following cloud resources used by the solutions running locally:
+### Local deployment IoT services
+The build.cmd script in the repository builds the solution code and also deploys the required IoT services to your subscription. 
+Local deployment creates the following used by the solution running locally:
 * IotHub - S1
 * DocumentDB - Standard
 * Storage - Standard GRS
 * Servicebus namespace/Eventhub
 * 3 Stream Analytics jobs
 
-To create these resources, you run "build.cmd local" from the repo root directory.  
+###Steps for local deployment
+1. Use your Git client to pull the latest version of the solution from this repository. 
+2. Open a **Developer Command Prompt for VS2013 as an Administrator**
+3. Navigate to the repository root directory. 
+4. Run `build.cmd local`
 
 This command will:
 * save account name, subscription, and deployment location into the local.config.user file
