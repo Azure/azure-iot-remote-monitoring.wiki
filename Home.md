@@ -2,7 +2,7 @@ Welcome to the azure-iot-remote-monitoring wiki!
 
 If you're visiting our repository for the first time, we suggest you take a look at the following articles:
 
-- [[Setting up development environment (Windows)]]
+- [[Set up development environment (Windows)]]
 outlines the prerequisites for deploying the remote monitoring preconfigured solution.
 
 - [[Local deployment and debugging]]
