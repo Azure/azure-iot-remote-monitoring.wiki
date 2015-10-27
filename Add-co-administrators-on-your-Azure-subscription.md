@@ -17,3 +17,5 @@ Exact steps for changing roles (requires AAD Admin permissions):
 7) Click Users  
 8) Select the user you want to switch roles  
 9) Click the Assign button and role (Admin) then click the check mark.  
+
+For more information, see guidance [here](https://msdn.microsoft.com/en-us/library/azure/gg456328.aspx).
