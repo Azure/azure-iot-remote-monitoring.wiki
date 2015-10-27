@@ -1,6 +1,7 @@
-[Currently applies only to October-Integration]
+[**Note:**Currently applies only to October-Integration]
 
-Cloud deployment creates the following cloud resources:
+### Cloud deployment IoT services
+The build.cmd script in the repository builds the solution code and also deploys the required IoT services to your Azure subscription. Cloud deployment creates the following:
 * 1 x IotHub - S2
 * 1 x DocumentDB - Standard
 * 1 x Storage - Standard GRS
@@ -10,7 +11,11 @@ Cloud deployment creates the following cloud resources:
 * 4 x Website - standard
 * 1 x Bing Maps api
 
-To create these resources, you run "build.cmd cloud [debug | release] <serviceName>" from the repo root directory.  
+###Steps for cloud deployment
+1. Use your Git client to pull the latest version of the solution from this repository. 
+2. Open a **Developer Command Prompt for VS2013 as an Administrator**. 
+3. Navigate to the repository root directory. 
+4. Run `build.cmd [dubug | release] <deploymentname>`
 
 This command will:
 * save account name, subscription, and deployment location into the <serviceName>.config.user file
