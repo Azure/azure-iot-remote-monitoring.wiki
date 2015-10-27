@@ -1,5 +1,5 @@
 The prerequisites for setting up the remote monitoring preconfigured solution are: 
-- Azure SDK 2.7 (You can download this version from [Azure SDK for .NET][azuresdkdownload]) 
+- Azure SDK 2.7.1 (You can download this version from [Azure SDK for .NET][azuresdkdownload]) 
 - Visual Studio 2013 Update 4
 - Azure Powershell (see [How to install and configure Azure PowerShell][powershell])
 
