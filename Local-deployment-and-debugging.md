@@ -1,6 +1,5 @@
 ### Local deployment IoT services
-The build.cmd script in the repository builds the solution code and also deploys the required IoT services to your subscription. 
-Local deployment creates the following used by the solution running locally:
+The build.cmd script in the repository builds the solution code and also deploys the required IoT services to your Azure subscription. Local deployment creates the following:
 * IotHub - S1
 * DocumentDB - Standard
 * Storage - Standard GRS
