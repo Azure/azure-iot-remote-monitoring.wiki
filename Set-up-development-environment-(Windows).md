@@ -1,5 +1,3 @@
-# Set up the development environment (Windows) 
-
 The prerequisites for setting up the remote monitoring preconfigured solution are: 
 - Azure SDK 2.7 (You can download this version from [Azure SDK for .NET][azuresdkdownload]) 
 - Visual Studio 2013 Update 4
