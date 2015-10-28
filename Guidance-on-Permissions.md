@@ -23,6 +23,8 @@ There can be many guest users/guests per AAD tenant. Guest users have a limited 
 **Create or Edit users in Azure AD**
 Instructions on how to create or edit users in Azure AD can be found [here](https://azure.microsoft.com/en-us/documentation/articles/active-directory-create-users/).
 
+**Assign App roles in AAD** Instructions for how to assign app roles can be found [here](https://github.com/Azure/azure-iot-remote-monitoring/wiki/Manually-setting-up-roles-and-assigning-permissions-in-Azure-Active-Directory-(AAD)#assigning-users-to-the-roles)
+
 ### Subscription roles 
 A detailed breakdown of Account Administrator, Service Administrator, and Co-Admins can be found [here] (https://msdn.microsoft.com/en-us/library/azure/hh531793.aspx), but for our purposes we focus mainly on the Service Administrator and the co-administrator.
 
@@ -34,8 +36,6 @@ There can be many co-administrators per Azure subscription. Same permissions as 
 
 **Add a co-administrator to an Azure subscription**
 Instructions for how to add a co-administrator can be found [here](https://msdn.microsoft.com/en-us/library/azure/gg456328.aspx)
-
-**Assign App roles in AAD** Instructions for how to assign app roles can be found [here](https://github.com/Azure/azure-iot-remote-monitoring/wiki/Manually-setting-up-roles-and-assigning-permissions-in-Azure-Active-Directory-(AAD)#assigning-users-to-the-roles)
 
 #### Application roles
 There are two defined and one implicit role we have defined in the application we've created for you when you provision a preconfigured solution. 
