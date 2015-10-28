@@ -45,15 +45,15 @@ This was done for convenience during development. You can remove this role by mo
 **Changing Application Roles**
 You must be an AAD global administrator to change roles for a user: 
 
-	1) Go to the [Azure Management portal](https://manage.windowsazure.com/)
+1) Go to the [Azure Management portal](https://manage.windowsazure.com/)
 
-	2) Select Active Directory
+2) Select Active Directory
 
-	3) Click the name of your AAD tenant 
+3) Click the name of your AAD tenant 
 
-	4) Click Applications. 
+4) Click Applications. 
 
-	5) If you don't see your application in the list, switch the "Show" drop down to "Applications my company owns" and click the check mark. 
+5) If you don't see your application in the list, switch the "Show" drop down to "Applications my company owns" and click the check mark. 
 
 	6) Click the name of the application that matches your preconfigured solution name. 
 
