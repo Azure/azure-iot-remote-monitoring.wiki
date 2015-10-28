@@ -89,7 +89,7 @@ You can run a cloud deployment from https://github.com/Azure/azure-iot-remote-mo
 
 2) Go to [https://github.com/Azure/azure-iot-remote-monitoring](https://github.com/Azure/azure-iot-remote-monitoring) (see more information on Cloud deployments [here](https://github.com/Azure/azure-iot-remote-monitoring/wiki/Cloud-deployment)) 
 
-3) Run build.cmd cloud [debug | release] <same name as previously deployed remote monitoring solution> (i.e. build.cmd cloud debug myRMSolution)
+3) Run build.cmd cloud [debug | release] < same name as previously deployed remote monitoring solution > (i.e. build.cmd cloud debug myRMSolution)
 
 4) When prompted, set the tenantid to be your newly created tenant instead of your previous tenant.  
 
