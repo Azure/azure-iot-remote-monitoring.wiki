@@ -9,7 +9,7 @@ When you first log-in to [azureiotsuite.com](https://www.azureiotsuite.com), we 
 	
 
 ### AAD roles
-More information on administrator roles in AAD can be found here: https://azure.microsoft.com/en-us/documentation/articles/active-directory-assign-admin-roles/ but for our purposes we focus mainly on the Global Administrator and the Domain User/Member. 
+More information on administrator roles in AAD can be found [here] (https://azure.microsoft.com/en-us/documentation/articles/active-directory-assign-admin-roles/), but for our purposes we focus mainly on the Global Administrator and the Domain User/Member. 
 
 **Global Administrator**
 There can be many global administrators per AAD tenant. When you create an AAD tenant, you are by default the global administrator of that tenant. The global administrator can provision a preconfigured solution and is assigned an ADMINISTRATOR role for the application inside of their AAD tenant. However, if another user in the same AAD tenant creates an application, the default role the global administrator is granted is IMPLICIT READ ONLY. Global administrators can assign roles for applications using the [Azure Management portal] (https://manage.windowsazure.com/)
@@ -24,13 +24,13 @@ There can be many guest users/guests per AAD tenant. Guest users have a limited 
 Instructions on how to create or edit users in Azure AD can be found [here](https://azure.microsoft.com/en-us/documentation/articles/active-directory-create-users/).
 
 ### Subscription roles 
-A detailed breakdown of Account Administrator, Service Administrator, and Co-Admins can be found [here] (https://msdn.microsoft.com/en-us/library/azure/hh531793.aspx): but for our purposes we focus mainly on the Service Administrator and the co-administrator.
+A detailed breakdown of Account Administrator, Service Administrator, and Co-Admins can be found [here] (https://msdn.microsoft.com/en-us/library/azure/hh531793.aspx), but for our purposes we focus mainly on the Service Administrator and the co-administrator.
 
 **Service Administrator**
 There can only be one service administrator per Azure subscription. The service administrator is authorized to access the Azure Management Portal for all subscriptions in the Azure account. They have the ability to add co-administrators on the subscription. They also are the only user that has permissions to create a mapping between subscription and AAD tenant. 
 	
 **Co-Administrator**
-There can be many co-administrators per Azure subscription. Same as a service administrator, but can't change the association of subscriptions to Azure Active Directories. 
+There can be many co-administrators per Azure subscription. Same permissions as a service administrator, but cannot change the association of subscriptions to Azure Active Directories. 
 
 **Add a co-administrator to an Azure subscription**
 Instructions for how to add a co-administrator can be found [here](https://msdn.microsoft.com/en-us/library/azure/gg456328.aspx)
@@ -39,8 +39,8 @@ Instructions for how to add a co-administrator can be found [here](https://msdn.
 There are two defined and one implicit role we have defined in the application we've created for you when you provision a preconfigured solution. 
 - ADMINISTRATOR - Has full control to add, manage, and remove devices
 - READ ONLY - Has ability to view devices
-- IMPLICIT READ ONLY - This is the same as ReadOnly, but is granted to all users of your AAD tenant.
-This was done for convenience during development. You can remove this role by modifying the RolePermissions.cs 
+- IMPLICIT READ ONLY - This is the same as Read Only, but is granted to all users of your AAD tenant.
+This was done for convenience during development. You can remove this role by modifying the [RolePermissions.cs](https://github.com/Azure/azure-iot-remote-monitoring/blob/master/DeviceAdministration/Web/Security/RolePermissions.cs) 
 
 **Changing Application Roles**
 You must be an AAD global administrator to change roles for a user: 
@@ -100,4 +100,3 @@ You may be a guest/guest user in the specified tenant. Please try switching tena
 **Why am I seeing this error when I have an Azure subscription?** _An Azure subscription is required to create pre-configured solutions. You can create a free trial account in just a couple of minutes._
 
 If you're certain you have an Azure subscription, validate the tenant mapping for your subscription and ensure the correct tenant is selected in the dropdown. 
-
