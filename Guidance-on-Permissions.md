@@ -55,13 +55,13 @@ You must be an AAD global administrator to change roles for a user:
 
 5) If you don't see your application in the list, switch the "Show" drop down to "Applications my company owns" and click the check mark. 
 
-	6) Click the name of the application that matches your preconfigured solution name. 
+6) Click the name of the application that matches your preconfigured solution name. 
 
-	7) Click users. 
+7) Click users. 
 
-	8) Select the user you want to switch roles. 
+8) Select the user you want to switch roles. 
 
-	9) Click the assign button and role you'd like to assign, click the check mark. 
+9) Click the assign button and role you'd like to assign, click the check mark. 
 	
 ### FAQ
 **I'm a service administrator and I'd like to change the directory mapping between my subscription and a specific AAD tenant. How do I do this? **
