@@ -64,7 +64,8 @@ You must be an AAD global administrator to change roles for a user:
 9) Click the assign button and role you'd like to assign, click the check mark. 
 	
 ### FAQ
-**I'm a service administrator and I'd like to change the directory mapping between my subscription and a specific AAD tenant. How do I do this? **
+
+**I'm a service administrator and I'd like to change the directory mapping between my subscription and a specific AAD tenant. How do I do this?**
 
 1) Go to the [Azure Management portal](https://manage.windowsazure.com/), click Settings in the list of services on the left-hand side.
 
@@ -76,10 +77,12 @@ You must be an AAD global administrator to change roles for a user:
 
 5) Confirm the directory mapping and affected co-administrators. Note: if moving from another directory, all co-administrators from the original directory will be removed.
 
-**I'm a domain user/member on the AAD tenant and I've created a preconfigured solution. How do I get assigned a role for my application? **
+**I'm a domain user/member on the AAD tenant and I've created a preconfigured solution. How do I get assigned a role for my application?**
+
 Ask a global administrator to assign you as a global administrator on the AAD tenant to get permissions to assign roles to users yourself or ask a global administrator to assign you a role. If you'd like to change the AAD tenant your preconfigured solution has been deployed to, see the next question. 
 
-**How do I switch the AAD tenant my remote monitoring preconfigured solution and application are assigned to? **
+**How do I switch the AAD tenant my remote monitoring preconfigured solution and application are assigned to?**
+
 You can run a cloud deployment from https://github.com/Azure/azure-iot-remote-monitoring and redeploy with a newly created AAD tenant. Since you are by default a global administrator when you create a new AAD tenant, you will have access for adding users and assigning roles to those users. 
 
 1) Create a new AAD directory in the [Azure Management portal] (https://manage.windowsazure.com/). 
@@ -91,8 +94,10 @@ You can run a cloud deployment from https://github.com/Azure/azure-iot-remote-mo
 4) When prompted, set the tenantid to be your newly created tenant instead of your previous tenant.  
 
 **Why am I seeing this error?** _Your account does not have the proper permissions to create a solution.  Please check with your account administrator or try with a different account._
+
 You may be a guest/guest user in the specified tenant. Please try switching tenants. 
 
-**Why am I seeing this error when I have an Azure subscription? **_An Azure subscription is required to create pre-configured solutions. You can create a free trial account in just a couple of minutes._
+**Why am I seeing this error when I have an Azure subscription?** _An Azure subscription is required to create pre-configured solutions. You can create a free trial account in just a couple of minutes._
+
 If you're certain you have an Azure subscription, validate the tenant mapping for your subscription and ensure the correct tenant is selected in the dropdown. 
 
