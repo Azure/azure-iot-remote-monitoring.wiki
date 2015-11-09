@@ -12,3 +12,5 @@ describes how to deploy locally and basic debugging.
 describes building and deploying the remote monitoring preconfigured solution fully on Azure.
 
 - [[Add co-administrators on your Azure subscription]] (recommended)
+
+You can connect your physical device to the remote monitoring solution. For guidance, take a look at [Connecting your device to the Azure IoT Suite remote monitoring solution](https://azure.microsoft.com/en-gb/documentation/articles/iot-suite-connecting-devices/), as well as the [Azure IoT Device SDKs](https://github.com/Azure/azure-iot-sdks). 
