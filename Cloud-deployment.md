@@ -1,5 +1,3 @@
-[**Note:**Currently applies only to October-Integration]
-
 ### Cloud deployment IoT services
 The build.cmd script in the repository builds the solution code and also deploys the required IoT services to your Azure subscription. Cloud deployment creates the following:
 * 1 x IotHub - S2
