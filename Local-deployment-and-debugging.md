@@ -18,3 +18,6 @@ This command will:
 * provision the resources and connect the Stream Analytics jobs to the IotHub, EventHub, and Storage account
 
 In addition it will save connection strings, end points, etc. in the local.config.user file, which git is setup to ignore (*.user files).  When you start either the web site or the webjob project, the configuration these services need will be retrieved from this file as well.
+
+###Running End to End
+While debugging a single project will allow you to see the code flow for that project, the entire solution will not function unless you have an instance of the Web, Simulator.WebJob, and EventProcessor.WebJob projects all started in separate instances of visual studio.
