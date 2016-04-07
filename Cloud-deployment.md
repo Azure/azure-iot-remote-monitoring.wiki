@@ -9,7 +9,7 @@ The build.cmd script in the repository builds the solution code and also deploys
 * 4 x Website - standard
 * 1 x Bing Maps api
 
-If you are running MSDN and want to control cost much of the costs come from IotHub S2.  You can not change a paid version of IoTHub to free after deployment so you must change it in /Common/Deployment/RemoteMonitoring.json line 58:
+Much of the costs come from IotHub S2, if you would like to reduce costs you will want to change this to the free sku.  You can not change a paid version of IoTHub to free after deployment so you must change it in /Common/Deployment/RemoteMonitoring.json line 58:
 
 `"defaultValue": "Free",`
 
